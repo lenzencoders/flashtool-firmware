@@ -21,6 +21,7 @@
 *.sct
 *.bak
 *.build_log.htm
+*.hex
 
 # Debug files
 *.cdb
